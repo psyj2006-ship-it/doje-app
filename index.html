@@ -675,6 +675,22 @@ div.it .v svg{display:none}
 @media(max-width:900px){.boot{inset:8px;border-radius:30px}}
 @media(max-width:440px){.boot{inset:0;border-radius:0}}
 @media (prefers-reduced-motion:reduce){.bsig .b1,.bsig .b2{animation:none;stroke-dashoffset:0}.bsig .b3,.bkr,.bln{animation:none;opacity:1;transform:none}.bln i{animation:none;transform:none}}
+
+/* 첫 화면 순차 등장 (로딩 뒤) */
+@keyframes spDown{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+.sp3 .s3-top{animation:spDown .6s cubic-bezier(.2,.8,.25,1) .1s both}
+.sp3 .mk-back{animation:mkIn1 .8s cubic-bezier(.2,1.1,.3,1) .4s both,bob 6s ease-in-out 1.6s infinite}
+.sp3 .mk-front{animation:mkIn2 .8s cubic-bezier(.2,1.1,.3,1) .75s both,bob 5s ease-in-out 1.9s infinite}
+.sp3 .s3-chip.s4c1{animation-delay:1.1s,2.2s}
+.sp3 .s3-chip.s4c2{animation-delay:1.3s,2.4s}
+.sp3 .s3-h{animation:spUp .7s cubic-bezier(.2,.8,.25,1) 1.55s both}
+.sp3 .s3-sign .sig .sg1{animation-delay:2.05s;animation-duration:1.4s}
+.sp3 .s3-sign .sig .sg2{animation-delay:3.5s}
+.sp3 .s3-sign .sig .sg3{animation-delay:3.75s}
+.sp3 .s3-sub{animation:spUp .7s cubic-bezier(.2,.8,.25,1) 2.4s both}
+.sp3 .s4-proof{animation:spUp .7s cubic-bezier(.2,.8,.25,1) 2.7s both}
+.sp3 .s3-ft{animation:spUp .7s cubic-bezier(.2,.8,.25,1) 3s both}
+@media (prefers-reduced-motion:reduce){.sp3 .s3-top,.sp3 .mk-back,.sp3 .mk-front,.sp3 .s3-h,.sp3 .s3-sub,.sp3 .s4-proof,.sp3 .s3-ft{animation:none}}
 </style>
 </head>
 <body>
